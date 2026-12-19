@@ -75,6 +75,21 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 
 <h3>Changelog / Release Notes</h3>
 
+**Version 3.5.0-dev.1 (TBD)**
+
+* **New Features**
+	* None.
+* **Improvements**
+	* None.
+* **Bugfixes**
+	* None.
+* **Developer Notes**
+	* None.
+* **Requires At Least**
+	* PHP v7.4.33.
+	* WordPress v6.0.
+	* WPSSO Core v22.9.0-dev.1.
+
 **Version 3.4.0 (2025/08/26)**
 
 * **New Features**
@@ -91,6 +106,10 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 	* WPSSO Core v21.5.1.
 
 == Upgrade Notice ==
+
+= 3.5.0-dev.1 =
+
+(TBD) None.
 
 = 3.4.0 =
 
